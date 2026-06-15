@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated data files
+football_matches_top5_2014_2025_raw_enriched.csv
+football_matches_top5_2014_2025_raw_from_parser.csv
+football_matches_top5_2014_2025_clean.csv
+football_matches_clean.csv
+football_data_download_manifest.csv
+football_team_wikidata_metadata.csv
+
+# Local data exports
+data/raw/*.csv
+data/processed/*.csv
+
+# Generated figures
+reports/figures/*.png
+reports/figures/*.jpg
+reports/figures/*.jpeg
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
